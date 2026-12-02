@@ -42,12 +42,16 @@ INTENT_KEYWORDS = {
 
     "activity": [
         "recommend activity",
+        "recommend an activity",
         "suggest activity",
+        "suggest an activity",
         "recommend something",
         "suggest something",
         "what should i do",
         "activity recommendation",
-        "i am bored"
+        "i am bored",
+        "give me an activity",
+        "suggest an activity for me"
     ],
 
     "ai_concept": [

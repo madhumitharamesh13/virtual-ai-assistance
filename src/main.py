@@ -171,7 +171,7 @@ def handle_activity(text):
         if category.lower() in text.lower():
             selected_category = category
             break
-
+        
     print(recommend_activity(selected_category))
 
 def process_command(user_input):
@@ -185,7 +185,7 @@ def process_command(user_input):
         return True
             
     analysis = analyze_input(user_input)
-
+    
     intent = analysis["intent"]
     text = user_input.lower().strip()
 
@@ -248,7 +248,7 @@ def process_command(user_input):
 def main():
 
     # Run the main Virtual AI Assistant application loop
-    
+
     display_welcome()
     running = True
 
