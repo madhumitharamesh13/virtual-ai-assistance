@@ -38,19 +38,27 @@ Installation and Execution
 
 1. Clone the Repository
 
-git clone <your-github-repository-url>
+git clone https://github.com/madhumitharamesh13/virtual-ai-assistance.git
 
 2. Navigate to the Project Directory
 
-cd virtual-ai-assistance
+cd virtual-ai-assistant
 
-3. Activate the Virtual Environment
+3. Create a Virtual Environment
+
+python -m venv .venv
+
+4. Activate the Virtual Environment
 
 Windows:
 
 .venv\Scripts\activate
 
-4. Run the Application
+5. Install Dependencies
+
+pip install -r requirements.txt
+
+6. Run the Application
 
 python -m src.main
 
@@ -81,9 +89,21 @@ These are educational demonstrations and do not involve training real machine le
 
 Testing
 
-The project includes automated tests to verify individual functionalities and application behavior.
+Testing
 
-Current test status: 35 automated tests passing.
+The project includes automated tests using pytest to verify individual functionalities and application behavior.
+
+- Automated Testing: 35 tests passing.
+- Manual Testing: 20 test cases documented and successfully executed.
+- Test Coverage: Core functionalities, input validation, error handling, session management and AI/ML/DL demonstrations.
+
+The manual testing report is available at:
+
+"test_results/manual_testing.md"
+
+To execute automated tests:
+
+pytest -v
 
 Project Information
 
